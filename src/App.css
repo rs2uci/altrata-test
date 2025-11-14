@@ -36,3 +36,32 @@
     transform: rotate(360deg);
   }
 }
+.calenderContainer {
+  padding: 40px;
+  margin: auto;
+  background: #f5f5f5; 
+}
+
+.container {
+  padding: 40px; 
+  background: #f5f5f5;
+   min-height: 100vh;
+}
+
+.date-picker{
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.date-picker label{
+  margin-right: 10px;
+  font-weight: 600;
+}
+
+.date-picker input{
+    padding: 6px 8px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
